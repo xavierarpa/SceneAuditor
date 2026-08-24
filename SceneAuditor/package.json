@@ -1,0 +1,9 @@
+{
+  "name": "com.xavierarpa.sceneauditor",
+  "version": "0.1.0",
+  "displayName": "Scene Auditor",
+  "description": "Unity Editor tool that audits, per scene, which MonoBehaviour scripts declared by each assembly definition (.asmdef) are actually present in the scene they belong to, and which ones are missing.",
+  "unity": "2022.3",
+  "author": { "name": "xavierarpa" },
+  "keywords": ["unity", "editor", "scene", "asmdef", "audit", "tool"]
+}
